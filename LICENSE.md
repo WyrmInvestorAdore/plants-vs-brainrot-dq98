@@ -1,4 +1,4 @@
-#  
+#  Experience death ball like never before with ultimate Script for death ball, the #1 Script. Includes infinite resources and auto-upgrade for
 
 
 
